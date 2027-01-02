@@ -1,7 +1,8 @@
 # kula
 ***A short visual novel about how money breaks families apart.*** \
 Your name is Steven, and your one of the four sons of Theodore Ashford. Your dad has just told all of you that he will die in one month. \
-Fight to take over his empire, Break relationships with siblings, and become the first name in his will.s
+Now you have to go on a trip around the world with your whole family. \
+Fight to take over his empire, Break relationships with siblings, and become the first name in his will
 
 ## Features
 - Detailed Dialog
