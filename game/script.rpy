@@ -5,7 +5,13 @@ define f = Character("Finn")
 define t = Character("Theodore")
 define m = Character("Mabel")
 
+image bg living room = im.Scale("images/living_room.png", config.screen_width, config.screen_height)
+image bg garden = im.Scale("images/garden.png", config.screen_width, config.screen_height)
+
+
+
 label start:
+    scene bg living room
     "All four of you are sitting in your parents' room."
     "The room is hot."
     "Your mum and dad are also in the room, seated slightly higher than you."
@@ -45,6 +51,7 @@ label start:
     steven "I'm sorry. I need some time alone."
     t "It's okay steven. Please, take as much time as you need."
     "You walk outside of your Dads mansion."
+    scene bg garden
     "You regret storming out."
     "But you know that it was better for you."
     "You sit down outside, on one of the benches."
@@ -64,6 +71,7 @@ label start:
             jump back_into_family_room
 
 label back_into_family_room:
+    scene bg living room
     "You walk back into the room where your family sits"
     t "Steven, your back!"
     steven "How are you happy dad?"
