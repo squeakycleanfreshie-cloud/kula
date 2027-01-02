@@ -1,5 +1,4 @@
 ﻿define s = Character("Stan")
-define m = Character("Mer")
 define stewie = Character("Stewie")
 define steven = Character("Steven")
 define f = Character("Finn")
@@ -52,5 +51,45 @@ label start:
     "It is a sunny day. The clouds are drifting slowly and making patterns in the sky."
     "You like looking at clouds and imagining a picture behind them."
     "You also like how everyone sees clouds differently."
+    "You lie down crying."
+    "Your dad is dying. You should be spending time with him now."
+    menu:
+        "Go back to the family":
+            jump back_into_family_room
+        "Spend more time alone":
+            "You stay ouside, for hours. Just thinking, crying and spiraling."
+            "Flutters of emotions rush through your brain, feeling like electric shcokcs."
+            "It's painful, and draining."
+            "After an hour you decide you want to go back to your family"
+            jump back_into_family_room
+
+label back_into_family_room:
+    "You walk back into the room where your family sits"
+    t "Steven, your back!"
+    steven "How are you happy dad?"
+    t "I have had some time to process it."
+    t "But now that stewie is back, I have some good news."
+    t "Mabel, would you like to tell them?"
+    m "Ok."
+    "Your mum breathes in."
+    m "We will be going on a family trip around the world, to cross off your dads bucket list!"
+    "She expects everyone to cheer, but everyone stays silent."
+    t "Yay!"
+    f "I don't think I can handle it."
+    t "We can all do this"
+    "Nobody else wants to defy your dad."
+    t "So everyones free?"
+    stewie "Ok"
+    s "Sounds like fun!"
+    f "I'm in."
+    menu:
+        "Say yes":
+            "Sure"
+        "Say yes (You have no choice)":
+            "I guess I have no choice."
+    t "Amazing! Our flights are booked for this afternoon!"
+    s "What?"
 
     return
+
+# how can I stop using the word yuo over nad over and over.
